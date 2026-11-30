@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:21:32.151Z",
+  "generatedAt": "2026-11-30T10:20:46.386Z",
   "period": "Son 24 saat reklam / güncel CRM",
   "setupComplete": true,
   "connections": {
@@ -8,19 +8,19 @@
   },
   "meta": {
     "adAccountId": "1521138858696042",
-    "totalSpend": 542.310001,
-    "totalMessages": 25,
-    "costPerMessage": 21.692400040000003,
+    "totalSpend": 607.3200019999999,
+    "totalMessages": 28,
+    "costPerMessage": 21.690000071428567,
     "platforms": {
       "facebook": {
-        "spend": 264.29771700000003,
-        "messages": 16,
-        "costPerMessage": 16.518607312500002
+        "spend": 306.45471,
+        "messages": 17,
+        "costPerMessage": 18.026747647058823
       },
       "instagram": {
-        "spend": 241.952109,
-        "messages": 9,
-        "costPerMessage": 26.883567666666668
+        "spend": 261.769905,
+        "messages": 11,
+        "costPerMessage": 23.797264090909092
       },
       "messenger": {
         "spend": 0,
@@ -33,7 +33,7 @@
         "costPerMessage": null
       },
       "whatsapp": {
-        "spend": 36.060175,
+        "spend": 39.095387,
         "messages": 0,
         "costPerMessage": null
       }
@@ -75,16 +75,16 @@
       },
       {
         "campaign": "grup reklam",
-        "spend": 300.38,
+        "spend": 300.71000000000004,
         "messages": 16,
-        "costPerMessage": 18.77375,
+        "costPerMessage": 18.794375000000002,
         "dateStart": "2026-11-29",
         "dateStop": "2026-11-29",
         "platforms": {
           "facebook": {
-            "spend": 126,
+            "spend": 126.33,
             "messages": 10,
-            "costPerMessage": 12.6
+            "costPerMessage": 12.633
           },
           "instagram": {
             "spend": 139.29,
@@ -114,16 +114,16 @@
       },
       {
         "campaign": "MUHAMMET YAZICI YENİ",
-        "spend": 203.20000000000002,
+        "spend": 204.16,
         "messages": 7,
-        "costPerMessage": 29.028571428571432,
+        "costPerMessage": 29.165714285714284,
         "dateStart": "2026-11-29",
         "dateStop": "2026-11-29",
         "platforms": {
           "facebook": {
-            "spend": 126.3,
+            "spend": 127.26,
             "messages": 4,
-            "costPerMessage": 31.575
+            "costPerMessage": 31.815
           },
           "instagram": {
             "spend": 76.68,
@@ -153,21 +153,21 @@
       },
       {
         "campaign": "grup reklam",
-        "spend": 18.040000000000003,
-        "messages": 1,
-        "costPerMessage": 18.040000000000003,
+        "spend": 32.760001,
+        "messages": 3,
+        "costPerMessage": 10.920000333333334,
         "dateStart": "2026-11-30",
         "dateStop": "2026-11-30",
         "platforms": {
           "facebook": {
-            "spend": 2.44,
-            "messages": 1,
-            "costPerMessage": 2.44
+            "spend": 8.09989,
+            "messages": 2,
+            "costPerMessage": 4.049945
           },
           "instagram": {
-            "spend": 14.91,
-            "messages": 0,
-            "costPerMessage": null
+            "spend": 21.075734,
+            "messages": 1,
+            "costPerMessage": 21.075734
           },
           "messenger": {
             "spend": 0,
@@ -180,7 +180,7 @@
             "costPerMessage": null
           },
           "whatsapp": {
-            "spend": 0.69,
+            "spend": 3.584377,
             "messages": 0,
             "costPerMessage": null
           }
@@ -192,21 +192,21 @@
       },
       {
         "campaign": "MUHAMMET YAZICI YENİ",
-        "spend": 20.690001000000002,
-        "messages": 1,
-        "costPerMessage": 20.690001000000002,
+        "spend": 69.690001,
+        "messages": 2,
+        "costPerMessage": 34.8450005,
         "dateStart": "2026-11-30",
         "dateStop": "2026-11-30",
         "platforms": {
           "facebook": {
-            "spend": 9.557717,
+            "spend": 44.76482,
             "messages": 1,
-            "costPerMessage": 9.557717
+            "costPerMessage": 44.76482
           },
           "instagram": {
-            "spend": 11.072109,
-            "messages": 0,
-            "costPerMessage": null
+            "spend": 24.724171,
+            "messages": 1,
+            "costPerMessage": 24.724171
           },
           "messenger": {
             "spend": 0,
@@ -219,30 +219,30 @@
             "costPerMessage": null
           },
           "whatsapp": {
-            "spend": 0.060175,
+            "spend": 0.20101,
             "messages": 0,
             "costPerMessage": null
           }
         },
         "decision": {
-          "label": "Bütçeyi artır",
-          "level": "good"
+          "label": "Takip et",
+          "level": "watch"
         }
       }
     ]
   },
   "crm": {
-    "total": 10692,
-    "dailyTotal": 31,
-    "new": 1751,
+    "total": 10695,
+    "dailyTotal": 34,
+    "new": 1753,
     "info": 233,
     "instagram": 70,
-    "hot": 59,
+    "hot": 60,
     "offer": 21,
     "waiting": 38,
-    "inProgress": 836,
-    "activePipeline": 2587,
-    "priority": 80,
+    "inProgress": 837,
+    "activePipeline": 2590,
+    "priority": 81,
     "won": 32,
     "rejected": 535,
     "archive": 7538,
@@ -254,7 +254,7 @@
         "sort": 10,
         "semantics": "",
         "group": "new",
-        "count": 1751
+        "count": 1753
       },
       {
         "id": "UC_3OEITX",
@@ -318,7 +318,7 @@
         "sort": 90,
         "semantics": "",
         "group": "hot",
-        "count": 59
+        "count": 60
       },
       {
         "id": "UC_G68KST",
@@ -435,5 +435,5 @@
     ],
     "status": "aktif"
   },
-  "advice": "grup reklam en verimli kampanya. MUHAMMET YAZICI YENİ yeniden değerlendirilmeli. Son 24 saatte 31 yeni lead oluştu. Öncelikli takipte 80 müşteri var: 59 sıcak müşteri ve 21 teklif bekleyen. Anlamlı kapanışlarda olumlu dönüşüm oranı %5.6. 7538 eski kayıt “Diğer/Arşiv” olarak ayrı tutuldu; olumsuz performansı şişirmiyor."
+  "advice": "grup reklam en verimli kampanya. MUHAMMET YAZICI YENİ yeniden değerlendirilmeli. Son 24 saatte 34 yeni lead oluştu. Öncelikli takipte 81 müşteri var: 60 sıcak müşteri ve 21 teklif bekleyen. Anlamlı kapanışlarda olumlu dönüşüm oranı %5.6. 7538 eski kayıt “Diğer/Arşiv” olarak ayrı tutuldu; olumsuz performansı şişirmiyor."
 }
