@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:08:45.357Z",
+  "generatedAt": "2026-11-30T01:21:32.151Z",
   "period": "Son 24 saat reklam / güncel CRM",
   "setupComplete": true,
   "connections": {
@@ -8,19 +8,19 @@
   },
   "meta": {
     "adAccountId": "1521138858696042",
-    "totalSpend": 780.3299999999999,
-    "totalMessages": 33,
-    "costPerMessage": 23.646363636363635,
+    "totalSpend": 542.310001,
+    "totalMessages": 25,
+    "costPerMessage": 21.692400040000003,
     "platforms": {
       "facebook": {
-        "spend": 395.073854,
-        "messages": 19,
-        "costPerMessage": 20.793360736842104
+        "spend": 264.29771700000003,
+        "messages": 16,
+        "costPerMessage": 16.518607312500002
       },
       "instagram": {
-        "spend": 349.49764300000004,
-        "messages": 14,
-        "costPerMessage": 24.96411735714286
+        "spend": 241.952109,
+        "messages": 9,
+        "costPerMessage": 26.883567666666668
       },
       "messenger": {
         "spend": 0,
@@ -33,7 +33,7 @@
         "costPerMessage": null
       },
       "whatsapp": {
-        "spend": 35.758503,
+        "spend": 36.060175,
         "messages": 0,
         "costPerMessage": null
       }
@@ -44,8 +44,8 @@
         "spend": 0,
         "messages": 0,
         "costPerMessage": null,
-        "dateStart": "2026-11-28",
-        "dateStop": "2026-11-28",
+        "dateStart": "2026-11-29",
+        "dateStop": "2026-11-29",
         "platforms": {
           "facebook": {
             "spend": 0,
@@ -75,21 +75,21 @@
       },
       {
         "campaign": "grup reklam",
-        "spend": 213.85,
-        "messages": 6,
-        "costPerMessage": 35.641666666666666,
-        "dateStart": "2026-11-28",
-        "dateStop": "2026-11-28",
+        "spend": 300.38,
+        "messages": 16,
+        "costPerMessage": 18.77375,
+        "dateStart": "2026-11-29",
+        "dateStop": "2026-11-29",
         "platforms": {
           "facebook": {
-            "spend": 104.41,
-            "messages": 4,
-            "costPerMessage": 26.1025
+            "spend": 126,
+            "messages": 10,
+            "costPerMessage": 12.6
           },
           "instagram": {
-            "spend": 105.53,
-            "messages": 2,
-            "costPerMessage": 52.765
+            "spend": 139.29,
+            "messages": 6,
+            "costPerMessage": 23.215
           },
           "messenger": {
             "spend": 0,
@@ -102,101 +102,33 @@
             "costPerMessage": null
           },
           "whatsapp": {
-            "spend": 3.91,
+            "spend": 35.09,
             "messages": 0,
             "costPerMessage": null
           }
         },
         "decision": {
-          "label": "Takip et",
-          "level": "watch"
+          "label": "Bütçeyi artır",
+          "level": "good"
         }
       },
       {
         "campaign": "MUHAMMET YAZICI YENİ",
-        "spend": 110.73,
+        "spend": 203.20000000000002,
         "messages": 7,
-        "costPerMessage": 15.81857142857143,
-        "dateStart": "2026-11-28",
-        "dateStop": "2026-11-28",
-        "platforms": {
-          "facebook": {
-            "spend": 59.49,
-            "messages": 2,
-            "costPerMessage": 29.745
-          },
-          "instagram": {
-            "spend": 51.24,
-            "messages": 5,
-            "costPerMessage": 10.248000000000001
-          },
-          "messenger": {
-            "spend": 0,
-            "messages": 0,
-            "costPerMessage": null
-          },
-          "audience_network": {
-            "spend": 0,
-            "messages": 0,
-            "costPerMessage": null
-          }
-        },
-        "decision": {
-          "label": "Bütçeyi artır",
-          "level": "good"
-        }
-      },
-      {
-        "campaign": "KASIM 2026",
-        "spend": 0,
-        "messages": 0,
-        "costPerMessage": null,
+        "costPerMessage": 29.028571428571432,
         "dateStart": "2026-11-29",
         "dateStop": "2026-11-29",
         "platforms": {
           "facebook": {
-            "spend": 0,
-            "messages": 0,
-            "costPerMessage": null
+            "spend": 126.3,
+            "messages": 4,
+            "costPerMessage": 31.575
           },
           "instagram": {
-            "spend": 0,
-            "messages": 0,
-            "costPerMessage": null
-          },
-          "messenger": {
-            "spend": 0,
-            "messages": 0,
-            "costPerMessage": null
-          },
-          "audience_network": {
-            "spend": 0,
-            "messages": 0,
-            "costPerMessage": null
-          }
-        },
-        "decision": {
-          "label": "Veri yetersiz",
-          "level": "watch"
-        }
-      },
-      {
-        "campaign": "grup reklam",
-        "spend": 269.72,
-        "messages": 14,
-        "costPerMessage": 19.26571428571429,
-        "dateStart": "2026-11-29",
-        "dateStop": "2026-11-29",
-        "platforms": {
-          "facebook": {
-            "spend": 114.859299,
-            "messages": 9,
-            "costPerMessage": 12.762144333333332
-          },
-          "instagram": {
-            "spend": 123.236134,
-            "messages": 5,
-            "costPerMessage": 24.647226800000002
+            "spend": 76.68,
+            "messages": 3,
+            "costPerMessage": 25.560000000000002
           },
           "messenger": {
             "spend": 0,
@@ -209,7 +141,46 @@
             "costPerMessage": null
           },
           "whatsapp": {
-            "spend": 31.624567,
+            "spend": 0.22,
+            "messages": 0,
+            "costPerMessage": null
+          }
+        },
+        "decision": {
+          "label": "Takip et",
+          "level": "watch"
+        }
+      },
+      {
+        "campaign": "grup reklam",
+        "spend": 18.040000000000003,
+        "messages": 1,
+        "costPerMessage": 18.040000000000003,
+        "dateStart": "2026-11-30",
+        "dateStop": "2026-11-30",
+        "platforms": {
+          "facebook": {
+            "spend": 2.44,
+            "messages": 1,
+            "costPerMessage": 2.44
+          },
+          "instagram": {
+            "spend": 14.91,
+            "messages": 0,
+            "costPerMessage": null
+          },
+          "messenger": {
+            "spend": 0,
+            "messages": 0,
+            "costPerMessage": null
+          },
+          "audience_network": {
+            "spend": 0,
+            "messages": 0,
+            "costPerMessage": null
+          },
+          "whatsapp": {
+            "spend": 0.69,
             "messages": 0,
             "costPerMessage": null
           }
@@ -221,21 +192,21 @@
       },
       {
         "campaign": "MUHAMMET YAZICI YENİ",
-        "spend": 186.03,
-        "messages": 6,
-        "costPerMessage": 31.005,
-        "dateStart": "2026-11-29",
-        "dateStop": "2026-11-29",
+        "spend": 20.690001000000002,
+        "messages": 1,
+        "costPerMessage": 20.690001000000002,
+        "dateStart": "2026-11-30",
+        "dateStop": "2026-11-30",
         "platforms": {
           "facebook": {
-            "spend": 116.314555,
-            "messages": 4,
-            "costPerMessage": 29.07863875
+            "spend": 9.557717,
+            "messages": 1,
+            "costPerMessage": 9.557717
           },
           "instagram": {
-            "spend": 69.491509,
-            "messages": 2,
-            "costPerMessage": 34.7457545
+            "spend": 11.072109,
+            "messages": 0,
+            "costPerMessage": null
           },
           "messenger": {
             "spend": 0,
@@ -248,29 +219,29 @@
             "costPerMessage": null
           },
           "whatsapp": {
-            "spend": 0.223936,
+            "spend": 0.060175,
             "messages": 0,
             "costPerMessage": null
           }
         },
         "decision": {
-          "label": "Takip et",
-          "level": "watch"
+          "label": "Bütçeyi artır",
+          "level": "good"
         }
       }
     ]
   },
   "crm": {
-    "total": 10689,
-    "dailyTotal": 42,
-    "new": 1748,
+    "total": 10692,
+    "dailyTotal": 31,
+    "new": 1751,
     "info": 233,
     "instagram": 70,
     "hot": 59,
     "offer": 21,
     "waiting": 38,
     "inProgress": 836,
-    "activePipeline": 2584,
+    "activePipeline": 2587,
     "priority": 80,
     "won": 32,
     "rejected": 535,
@@ -283,7 +254,7 @@
         "sort": 10,
         "semantics": "",
         "group": "new",
-        "count": 1748
+        "count": 1751
       },
       {
         "id": "UC_3OEITX",
@@ -464,5 +435,5 @@
     ],
     "status": "aktif"
   },
-  "advice": "MUHAMMET YAZICI YENİ en verimli kampanya. grup reklam yeniden değerlendirilmeli. Son 24 saatte 42 yeni lead oluştu. Öncelikli takipte 80 müşteri var: 59 sıcak müşteri ve 21 teklif bekleyen. Anlamlı kapanışlarda olumlu dönüşüm oranı %5.6. 7538 eski kayıt “Diğer/Arşiv” olarak ayrı tutuldu; olumsuz performansı şişirmiyor."
+  "advice": "grup reklam en verimli kampanya. MUHAMMET YAZICI YENİ yeniden değerlendirilmeli. Son 24 saatte 31 yeni lead oluştu. Öncelikli takipte 80 müşteri var: 59 sıcak müşteri ve 21 teklif bekleyen. Anlamlı kapanışlarda olumlu dönüşüm oranı %5.6. 7538 eski kayıt “Diğer/Arşiv” olarak ayrı tutuldu; olumsuz performansı şişirmiyor."
 }
