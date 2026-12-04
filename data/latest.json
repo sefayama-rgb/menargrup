@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:20:54.087Z",
+  "generatedAt": "2026-12-04T17:16:30.191Z",
   "period": "Son 24 saat reklam / güncel CRM",
   "setupComplete": true,
   "connections": {
@@ -8,19 +8,19 @@
   },
   "meta": {
     "adAccountId": "1521138858696042",
-    "totalSpend": 315.97,
-    "totalMessages": 22,
-    "costPerMessage": 14.362272727272728,
+    "totalSpend": 471.80999899999995,
+    "totalMessages": 27,
+    "costPerMessage": 17.474444407407404,
     "platforms": {
       "facebook": {
-        "spend": 122.585834,
-        "messages": 11,
-        "costPerMessage": 11.144166727272728
+        "spend": 173.821791,
+        "messages": 14,
+        "costPerMessage": 12.415842214285714
       },
       "instagram": {
-        "spend": 181.39350300000004,
-        "messages": 10,
-        "costPerMessage": 18.139350300000004
+        "spend": 284.211029,
+        "messages": 12,
+        "costPerMessage": 23.684252416666666
       },
       "messenger": {
         "spend": 0,
@@ -33,24 +33,24 @@
         "costPerMessage": null
       },
       "whatsapp": {
-        "spend": 11.990663000000001,
+        "spend": 13.777179000000002,
         "messages": 1,
-        "costPerMessage": 11.990663000000001
+        "costPerMessage": 13.777179000000002
       }
     },
     "campaigns": [
       {
         "campaign": "grup reklam",
-        "spend": 152.6,
+        "spend": 152.81,
         "messages": 12,
-        "costPerMessage": 12.716666666666667,
+        "costPerMessage": 12.734166666666667,
         "dateStart": "2026-12-03",
         "dateStop": "2026-12-03",
         "platforms": {
           "facebook": {
-            "spend": 38.05,
+            "spend": 38.26,
             "messages": 4,
-            "costPerMessage": 9.5125
+            "costPerMessage": 9.565
           },
           "instagram": {
             "spend": 103.92,
@@ -80,16 +80,16 @@
       },
       {
         "campaign": "MUHAMMET YAZICI YENİ",
-        "spend": 96.27999999999999,
+        "spend": 96.49999999999999,
         "messages": 2,
-        "costPerMessage": 48.13999999999999,
+        "costPerMessage": 48.24999999999999,
         "dateStart": "2026-12-03",
         "dateStop": "2026-12-03",
         "platforms": {
           "facebook": {
-            "spend": 52.13,
+            "spend": 52.35,
             "messages": 2,
-            "costPerMessage": 26.065
+            "costPerMessage": 26.175
           },
           "instagram": {
             "spend": 43.94,
@@ -119,21 +119,21 @@
       },
       {
         "campaign": "grup reklam",
-        "spend": 34.690000000000005,
-        "messages": 4,
-        "costPerMessage": 8.672500000000001,
+        "spend": 136.33999899999998,
+        "messages": 8,
+        "costPerMessage": 17.042499874999997,
         "dateStart": "2026-12-04",
         "dateStop": "2026-12-04",
         "platforms": {
           "facebook": {
-            "spend": 11.116409,
-            "messages": 2,
-            "costPerMessage": 5.5582045
+            "spend": 35.896599,
+            "messages": 5,
+            "costPerMessage": 7.1793198
           },
           "instagram": {
-            "spend": 22.422928,
-            "messages": 2,
-            "costPerMessage": 11.211464
+            "spend": 97.506221,
+            "messages": 3,
+            "costPerMessage": 32.50207366666667
           },
           "messenger": {
             "spend": 0,
@@ -146,7 +146,7 @@
             "costPerMessage": null
           },
           "whatsapp": {
-            "spend": 1.150663,
+            "spend": 2.937179,
             "messages": 0,
             "costPerMessage": null
           }
@@ -158,21 +158,21 @@
       },
       {
         "campaign": "MUHAMMET YAZICI YENİ",
-        "spend": 32.400000000000006,
-        "messages": 4,
-        "costPerMessage": 8.100000000000001,
+        "spend": 86.16,
+        "messages": 5,
+        "costPerMessage": 17.232,
         "dateStart": "2026-12-04",
         "dateStop": "2026-12-04",
         "platforms": {
           "facebook": {
-            "spend": 21.289425,
+            "spend": 47.315192,
             "messages": 3,
-            "costPerMessage": 7.096475000000001
+            "costPerMessage": 15.771730666666668
           },
           "instagram": {
-            "spend": 11.110575,
-            "messages": 1,
-            "costPerMessage": 11.110575
+            "spend": 38.844808,
+            "messages": 2,
+            "costPerMessage": 19.422404
           },
           "messenger": {
             "spend": 0,
@@ -193,17 +193,17 @@
     ]
   },
   "crm": {
-    "total": 10775,
-    "dailyTotal": 21,
-    "new": 1832,
+    "total": 10780,
+    "dailyTotal": 26,
+    "new": 1836,
     "info": 232,
     "instagram": 70,
-    "hot": 61,
+    "hot": 62,
     "offer": 21,
     "waiting": 37,
-    "inProgress": 833,
-    "activePipeline": 2665,
-    "priority": 82,
+    "inProgress": 834,
+    "activePipeline": 2670,
+    "priority": 83,
     "won": 32,
     "rejected": 540,
     "archive": 7538,
@@ -215,7 +215,7 @@
         "sort": 10,
         "semantics": "",
         "group": "new",
-        "count": 1832
+        "count": 1836
       },
       {
         "id": "UC_3OEITX",
@@ -279,7 +279,7 @@
         "sort": 90,
         "semantics": "",
         "group": "hot",
-        "count": 61
+        "count": 62
       },
       {
         "id": "UC_G68KST",
@@ -396,5 +396,5 @@
     ],
     "status": "aktif"
   },
-  "advice": "MUHAMMET YAZICI YENİ en verimli kampanya. MUHAMMET YAZICI YENİ yeniden değerlendirilmeli. Son 24 saatte 21 yeni lead oluştu. Öncelikli takipte 82 müşteri var: 61 sıcak müşteri ve 21 teklif bekleyen. Anlamlı kapanışlarda olumlu dönüşüm oranı %5.6. 7538 eski kayıt “Diğer/Arşiv” olarak ayrı tutuldu; olumsuz performansı şişirmiyor."
+  "advice": "grup reklam en verimli kampanya. MUHAMMET YAZICI YENİ yeniden değerlendirilmeli. Son 24 saatte 26 yeni lead oluştu. Öncelikli takipte 83 müşteri var: 62 sıcak müşteri ve 21 teklif bekleyen. Anlamlı kapanışlarda olumlu dönüşüm oranı %5.6. 7538 eski kayıt “Diğer/Arşiv” olarak ayrı tutuldu; olumsuz performansı şişirmiyor."
 }
