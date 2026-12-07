@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:57:13.956Z",
+  "generatedAt": "2026-12-07T02:23:49.151Z",
   "weeks": [
     {
       "weekStart": "2026-08-17",
@@ -497,6 +497,65 @@
       "crmCloseConversionRate": 0,
       "crmTotal": 10823,
       "crmActivePipeline": 2713,
+      "crmPriority": 83,
+      "crmHot": 62,
+      "crmOffer": 21,
+      "taskTotal": 350,
+      "taskOpen": 234,
+      "taskWaiting": 152,
+      "taskInProgress": 74,
+      "taskOverdue": 8,
+      "taskCreatedThisWeek": 0,
+      "taskCompletedThisWeek": 0,
+      "metaStatus": "aktif",
+      "bitrixStatus": "aktif",
+      "tasksStatus": "aktif"
+    },
+    {
+      "weekStart": "2026-12-07",
+      "weekEnd": "2026-12-13",
+      "asOfDate": "2026-12-07",
+      "generatedAt": "2026-12-07T02:23:49.150Z",
+      "metaSpend": 48.06,
+      "metaMessages": 3,
+      "metaCostPerMessage": 16.02,
+      "metaPlatforms": {
+        "facebook": {
+          "spend": 12.795083,
+          "messages": 2,
+          "costPerMessage": 6.3975415
+        },
+        "instagram": {
+          "spend": 32.074834,
+          "messages": 1,
+          "costPerMessage": 32.074834
+        },
+        "messenger": {
+          "spend": 0,
+          "messages": 0,
+          "costPerMessage": null
+        },
+        "audience_network": {
+          "spend": 0,
+          "messages": 0,
+          "costPerMessage": null
+        },
+        "whatsapp": {
+          "spend": 3.190083,
+          "messages": 0,
+          "costPerMessage": null
+        }
+      },
+      "metaFbSpend": 12.795083,
+      "metaIgSpend": 32.074834,
+      "metaFbMessages": 2,
+      "metaIgMessages": 1,
+      "crmNewLeads": 4,
+      "crmWonClosed": 0,
+      "crmRejectedClosed": 0,
+      "crmCloseConversionRate": 0,
+      "crmTotal": 10827,
+      "crmActivePipeline": 2717,
       "crmPriority": 83,
       "crmHot": 62,
       "crmOffer": 21,
