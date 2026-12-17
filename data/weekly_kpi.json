@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:31:35.032Z",
+  "generatedAt": "2026-12-17T07:47:21.581Z",
   "weeks": [
     {
       "weekStart": "2026-08-17",
@@ -579,20 +579,20 @@
       "weekStart": "2026-12-14",
       "weekEnd": "2026-12-20",
       "asOfDate": "2026-12-17",
-      "generatedAt": "2026-12-17T01:31:35.031Z",
-      "metaSpend": 1951.220001,
+      "generatedAt": "2026-12-17T07:47:21.579Z",
+      "metaSpend": 2019.4099999999996,
       "metaMessages": 93,
-      "metaCostPerMessage": 20.98086022580645,
+      "metaCostPerMessage": 21.714086021505373,
       "metaPlatforms": {
         "facebook": {
-          "spend": 951.0820920000001,
+          "spend": 995.7566560000002,
           "messages": 43,
-          "costPerMessage": 22.118188186046513
+          "costPerMessage": 23.157131534883728
         },
         "instagram": {
-          "spend": 940.873974,
+          "spend": 963.440843,
           "messages": 44,
-          "costPerMessage": 21.38349940909091
+          "costPerMessage": 21.896382795454546
         },
         "messenger": {
           "spend": 0,
@@ -605,9 +605,9 @@
           "costPerMessage": null
         },
         "whatsapp": {
-          "spend": 58.54368100000001,
+          "spend": 59.492247000000006,
           "messages": 6,
-          "costPerMessage": 9.757280166666668
+          "costPerMessage": 9.9153745
         },
         "threads": {
           "spend": 0.720254,
@@ -615,8 +615,8 @@
           "costPerMessage": null
         }
       },
-      "metaFbSpend": 951.0820920000001,
-      "metaIgSpend": 940.873974,
+      "metaFbSpend": 995.7566560000002,
+      "metaIgSpend": 963.440843,
       "metaFbMessages": 43,
       "metaIgMessages": 44,
       "crmNewLeads": 85,
