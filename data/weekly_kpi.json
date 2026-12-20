@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:12:17.061Z",
+  "generatedAt": "2026-12-20T16:11:02.752Z",
   "weeks": [
     {
       "weekStart": "2026-08-17",
@@ -579,20 +579,20 @@
       "weekStart": "2026-12-14",
       "weekEnd": "2026-12-20",
       "asOfDate": "2026-12-20",
-      "generatedAt": "2026-12-20T11:12:17.059Z",
-      "metaSpend": 3241.4700000000003,
-      "metaMessages": 144,
-      "metaCostPerMessage": 22.510208333333335,
+      "generatedAt": "2026-12-20T16:11:02.751Z",
+      "metaSpend": 3345.5200000000004,
+      "metaMessages": 151,
+      "metaCostPerMessage": 22.155761589403976,
       "metaPlatforms": {
         "facebook": {
-          "spend": 1440.2653939999998,
-          "messages": 61,
-          "costPerMessage": 23.610908098360653
+          "spend": 1476.178467,
+          "messages": 62,
+          "costPerMessage": 23.809330112903226
         },
         "instagram": {
-          "spend": 1666.279764,
-          "messages": 72,
-          "costPerMessage": 23.142774499999998
+          "spend": 1720.797594,
+          "messages": 77,
+          "costPerMessage": 22.3480207012987
         },
         "messenger": {
           "spend": 0,
@@ -605,9 +605,9 @@
           "costPerMessage": null
         },
         "whatsapp": {
-          "spend": 133.954588,
-          "messages": 11,
-          "costPerMessage": 12.177689818181818
+          "spend": 147.573685,
+          "messages": 12,
+          "costPerMessage": 12.297807083333334
         },
         "threads": {
           "spend": 0.970254,
@@ -615,16 +615,16 @@
           "costPerMessage": null
         }
       },
-      "metaFbSpend": 1440.2653939999998,
-      "metaIgSpend": 1666.279764,
-      "metaFbMessages": 61,
-      "metaIgMessages": 72,
-      "crmNewLeads": 130,
+      "metaFbSpend": 1476.178467,
+      "metaIgSpend": 1720.797594,
+      "metaFbMessages": 62,
+      "metaIgMessages": 77,
+      "crmNewLeads": 136,
       "crmWonClosed": 0,
       "crmRejectedClosed": 1,
       "crmCloseConversionRate": 0,
-      "crmTotal": 11118,
-      "crmActivePipeline": 3007,
+      "crmTotal": 11124,
+      "crmActivePipeline": 3013,
       "crmPriority": 83,
       "crmHot": 62,
       "crmOffer": 21,
