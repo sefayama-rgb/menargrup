@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:32:57.389Z",
+  "generatedAt": "2026-12-20T05:40:45.298Z",
   "period": "Son 24 saat reklam / güncel CRM",
   "setupComplete": true,
   "connections": {
@@ -8,19 +8,19 @@
   },
   "meta": {
     "adAccountId": "1521138858696042",
-    "totalSpend": 385.671879,
-    "totalMessages": 19,
-    "costPerMessage": 20.29851994736842,
+    "totalSpend": 431.90999999999997,
+    "totalMessages": 20,
+    "costPerMessage": 21.595499999999998,
     "platforms": {
       "facebook": {
-        "spend": 132.393935,
-        "messages": 5,
-        "costPerMessage": 26.478787
+        "spend": 156.619619,
+        "messages": 6,
+        "costPerMessage": 26.103269833333332
       },
       "instagram": {
-        "spend": 236.55916399999998,
+        "spend": 258.007069,
         "messages": 12,
-        "costPerMessage": 19.713263666666666
+        "costPerMessage": 21.500589083333335
       },
       "messenger": {
         "spend": 0,
@@ -33,9 +33,9 @@
         "costPerMessage": null
       },
       "whatsapp": {
-        "spend": 16.68878,
+        "spend": 17.253312,
         "messages": 2,
-        "costPerMessage": 8.34439
+        "costPerMessage": 8.626656
       },
       "threads": {
         "spend": 0.03,
@@ -46,16 +46,16 @@
     "campaigns": [
       {
         "campaign": "grup reklam",
-        "spend": 187.26,
+        "spend": 187.39,
         "messages": 12,
-        "costPerMessage": 15.604999999999999,
+        "costPerMessage": 15.615833333333333,
         "dateStart": "2026-12-19",
         "dateStop": "2026-12-19",
         "platforms": {
           "facebook": {
-            "spend": 59.17,
+            "spend": 59.3,
             "messages": 1,
-            "costPerMessage": 59.17
+            "costPerMessage": 59.3
           },
           "instagram": {
             "spend": 111.99,
@@ -124,19 +124,19 @@
       },
       {
         "campaign": "grup reklam",
-        "spend": 34.231879,
-        "messages": 2,
-        "costPerMessage": 17.1159395,
+        "spend": 57.25,
+        "messages": 3,
+        "costPerMessage": 19.083333333333332,
         "dateStart": "2026-12-20",
         "dateStop": "2026-12-20",
         "platforms": {
           "facebook": {
-            "spend": 11.383081,
-            "messages": 2,
-            "costPerMessage": 5.6915405
+            "spend": 28.11588,
+            "messages": 3,
+            "costPerMessage": 9.37196
           },
           "instagram": {
-            "spend": 22.260018,
+            "spend": 27.980808,
             "messages": 0,
             "costPerMessage": null
           },
@@ -151,7 +151,7 @@
             "costPerMessage": null
           },
           "whatsapp": {
-            "spend": 0.58878,
+            "spend": 1.153312,
             "messages": 0,
             "costPerMessage": null
           }
@@ -163,21 +163,21 @@
       },
       {
         "campaign": "Japonya",
-        "spend": 29.37,
+        "spend": 52.46,
         "messages": 2,
-        "costPerMessage": 14.685,
+        "costPerMessage": 26.23,
         "dateStart": "2026-12-20",
         "dateStop": "2026-12-20",
         "platforms": {
           "facebook": {
-            "spend": 18.300854,
+            "spend": 25.663739,
             "messages": 0,
             "costPerMessage": null
           },
           "instagram": {
-            "spend": 11.069146,
+            "spend": 26.796261,
             "messages": 2,
-            "costPerMessage": 5.534573
+            "costPerMessage": 13.3981305
           },
           "messenger": {
             "spend": 0,
@@ -191,8 +191,8 @@
           }
         },
         "decision": {
-          "label": "Bütçeyi artır",
-          "level": "good"
+          "label": "Takip et",
+          "level": "watch"
         }
       }
     ]
@@ -401,5 +401,5 @@
     ],
     "status": "aktif"
   },
-  "advice": "Japonya en verimli kampanya. Japonya yeniden değerlendirilmeli. Son 24 saatte 18 yeni lead oluştu. Öncelikli takipte 83 müşteri var: 62 sıcak müşteri ve 21 teklif bekleyen. Anlamlı kapanışlarda olumlu dönüşüm oranı %5.6. 7538 eski kayıt “Diğer/Arşiv” olarak ayrı tutuldu; olumsuz performansı şişirmiyor."
+  "advice": "grup reklam en verimli kampanya. Japonya yeniden değerlendirilmeli. Son 24 saatte 18 yeni lead oluştu. Öncelikli takipte 83 müşteri var: 62 sıcak müşteri ve 21 teklif bekleyen. Anlamlı kapanışlarda olumlu dönüşüm oranı %5.6. 7538 eski kayıt “Diğer/Arşiv” olarak ayrı tutuldu; olumsuz performansı şişirmiyor."
 }
