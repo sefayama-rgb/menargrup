@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:41:48.022Z",
+  "generatedAt": "2026-12-21T09:44:07.910Z",
   "period": "Son 24 saat reklam / güncel CRM",
   "setupComplete": true,
   "connections": {
@@ -8,19 +8,19 @@
   },
   "meta": {
     "adAccountId": "1521138858696042",
-    "totalSpend": 530.46,
+    "totalSpend": 584.128104,
     "totalMessages": 28,
-    "costPerMessage": 18.945,
+    "costPerMessage": 20.861718,
     "platforms": {
       "facebook": {
-        "spend": 216.19062100000002,
+        "spend": 249.482705,
         "messages": 10,
-        "costPerMessage": 21.6190621
+        "costPerMessage": 24.9482705
       },
       "instagram": {
-        "spend": 283.389364,
+        "spend": 302.37333400000006,
         "messages": 15,
-        "costPerMessage": 18.892624266666665
+        "costPerMessage": 20.15822226666667
       },
       "messenger": {
         "spend": 0,
@@ -33,24 +33,24 @@
         "costPerMessage": null
       },
       "whatsapp": {
-        "spend": 30.880015,
+        "spend": 32.272065,
         "messages": 3,
-        "costPerMessage": 10.293338333333333
+        "costPerMessage": 10.757354999999999
       }
     },
     "campaigns": [
       {
         "campaign": "grup reklam",
-        "spend": 271.62,
+        "spend": 271.92,
         "messages": 21,
-        "costPerMessage": 12.934285714285714,
+        "costPerMessage": 12.94857142857143,
         "dateStart": "2026-12-20",
         "dateStop": "2026-12-20",
         "platforms": {
           "facebook": {
-            "spend": 102.68,
+            "spend": 102.98,
             "messages": 8,
-            "costPerMessage": 12.835
+            "costPerMessage": 12.8725
           },
           "instagram": {
             "spend": 138.08,
@@ -80,16 +80,16 @@
       },
       {
         "campaign": "Japonya",
-        "spend": 222.82999999999998,
+        "spend": 224.94,
         "messages": 5,
-        "costPerMessage": 44.565999999999995,
+        "costPerMessage": 44.988,
         "dateStart": "2026-12-20",
         "dateStop": "2026-12-20",
         "platforms": {
           "facebook": {
-            "spend": 96.67,
+            "spend": 98.78,
             "messages": 1,
-            "costPerMessage": 96.67
+            "costPerMessage": 98.78
           },
           "instagram": {
             "spend": 126.16,
@@ -114,21 +114,21 @@
       },
       {
         "campaign": "grup reklam",
-        "spend": 13.450000000000001,
+        "spend": 32.548103999999995,
         "messages": 2,
-        "costPerMessage": 6.7250000000000005,
+        "costPerMessage": 16.274051999999998,
         "dateStart": "2026-12-21",
         "dateStop": "2026-12-21",
         "platforms": {
           "facebook": {
-            "spend": 5.884375,
+            "spend": 18.377021,
             "messages": 1,
-            "costPerMessage": 5.884375
+            "costPerMessage": 18.377021
           },
           "instagram": {
-            "spend": 7.54561,
+            "spend": 12.759018,
             "messages": 1,
-            "costPerMessage": 7.54561
+            "costPerMessage": 12.759018
           },
           "messenger": {
             "spend": 0,
@@ -141,7 +141,7 @@
             "costPerMessage": null
           },
           "whatsapp": {
-            "spend": 0.020015,
+            "spend": 1.412065,
             "messages": 0,
             "costPerMessage": null
           }
@@ -153,19 +153,19 @@
       },
       {
         "campaign": "Japonya",
-        "spend": 22.560000000000002,
+        "spend": 54.72,
         "messages": 0,
         "costPerMessage": null,
         "dateStart": "2026-12-21",
         "dateStop": "2026-12-21",
         "platforms": {
           "facebook": {
-            "spend": 10.956246,
+            "spend": 29.345684,
             "messages": 0,
             "costPerMessage": null
           },
           "instagram": {
-            "spend": 11.603754,
+            "spend": 25.374316,
             "messages": 0,
             "costPerMessage": null
           },
